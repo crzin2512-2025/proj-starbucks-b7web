@@ -17,6 +17,39 @@ header .line {
     max-width: 1140px;
     margin: auto;
 }
+.bar {
+    background-color: #006341;
+    width: 168px;
+    height: 22px;
+}
+h1 {
+    font-family: 'oswald', Arial, Helvetica, sans-serif;
+    font-size: 90px;
+    font-weight: bold;
+    line-height: 90px;
+    margin-bottom: 30px;
+}
+h2 {
+    font-family: 'oswald', Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 35px;
+    line-height: 45px;
+    margin: 0;
+    margin: 20px 0;
+}
+.button {
+    display: inline-block;
+    border: 2px solid #454545;
+    border-radius: 3px;
+    padding: 10px 30px;
+    color: #454545;
+    text-decoration: none;
+}
+.button:hover {
+    color: #FFF;
+    background-color: #454545;
+    transition: 0.1s linear;
+}
 
 .header--area {
     display: flex;
@@ -76,13 +109,7 @@ header .line {
     background-size: cover;
     padding-top:90px;
 }
-.banner h1 {
-    font-family: 'oswald', Arial, Helvetica, sans-serif;
-    font-size: 90px;
-    font-weight: bold;
-    line-height: 90px;
-    margin-bottom: 30px;
-}
+
 .banner--images {
     margin-top: 60px;
 }
@@ -93,4 +120,33 @@ header .line {
     border: 6px solid #117050;
     border-radius: 50%;
     margin-right: 40px;
+}
+
+.area1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.area1--content {
+    padding: 80px;
+}
+.area1-quote {
+    margin-bottom: 30px;
+}
+.area1--text  {
+    margin-bottom: 50px;
+}
+.area1--img1 {
+    background-color: green;
+    height: 350px;
+    background-image: url('../img/f2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.area1--img2 {
+    background-color: red;
+    grid-column: 2/3;   
+    grid-row: 1/ span 2;
+    background-image: url('../img/f1.jpg');
+    background-size: cover;
+    background-position: center;
 }
